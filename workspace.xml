@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="39e40b9c-d03f-4f5c-bdff-9086269d8ef3" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2qa149mFV4v4Z1LYJgOniic4LSt" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CSSSelectors.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ClickMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DeselectMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FindElementMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FindElementsMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FirstScript.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GetAttributeMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GetMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GetTextMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IsDisplayedMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ManageCookies.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ModuleAssignment.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NavigateMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OptionMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProductsPage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RegisterAccountPage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SelectMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwitchToMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WebElementMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WindowHandleMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WindowMethods.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/maniu/IdeaProjects/SeleniumJavaTraining&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/maniu/IdeaProjects/SeleniumJavaTraining/src/main/java/org/example/Main.java&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\maniu\IdeaProjects\SeleniumJavaTraining\src\test\resources\drivers" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.CSSSelectors">
+    <configuration name="CSSSelectors" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.examples.tests.CSSSelectors" />
+      <module name="SeleniumJavaTraining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.examples.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ModuleAssignment" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.examples.tests.ModuleAssignment" />
+      <module name="SeleniumJavaTraining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.examples.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductsPage" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.examples.tests.ProductsPage" />
+      <module name="SeleniumJavaTraining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.examples.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RegisterAccountPage" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.examples.tests.RegisterAccountPage" />
+      <module name="SeleniumJavaTraining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.examples.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WindowHandleMethod" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.examples.tests.WindowHandleMethod" />
+      <module name="SeleniumJavaTraining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.examples.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CSSSelectors" />
+        <item itemvalue="Application.ProductsPage" />
+        <item itemvalue="Application.RegisterAccountPage" />
+        <item itemvalue="Application.ModuleAssignment" />
+        <item itemvalue="Application.WindowHandleMethod" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fdfe4dae3a2d-intellij.indexing.shared.core-IU-243.22562.218" />
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-IU-243.22562.218" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="39e40b9c-d03f-4f5c-bdff-9086269d8ef3" name="Changes" comment="" />
+      <created>1734885679566</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1734885679566</updated>
+      <workItem from="1734885681277" duration="1057000" />
+      <workItem from="1734886902286" duration="2271000" />
+      <workItem from="1734933942881" duration="18000" />
+      <workItem from="1734934000127" duration="1004000" />
+      <workItem from="1734952334178" duration="6020000" />
+      <workItem from="1734966463193" duration="5466000" />
+      <workItem from="1735364802286" duration="5177000" />
+      <workItem from="1735978204791" duration="7826000" />
+      <workItem from="1736001964380" duration="2425000" />
+      <workItem from="1736153587747" duration="3799000" />
+      <workItem from="1736172574137" duration="909000" />
+      <workItem from="1736173816648" duration="165000" />
+      <workItem from="1736174055202" duration="67000" />
+      <workItem from="1736184936670" duration="35000" />
+      <workItem from="1736185035883" duration="46000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/examples/tests/SwitchToMethods.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/examples/tests/CSSSelectors.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.IllegalStateException" package="java.lang" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
